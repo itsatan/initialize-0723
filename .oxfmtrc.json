@@ -1,0 +1,11 @@
+{
+    "$schema": "./node_modules/oxfmt/configuration_schema.json",
+    // 要从格式化中排除的全局模式
+    "ignorePatterns": [],
+    // 每级缩进的空格数
+    "tabWidth": 4,
+    // 配置导入排序
+    "sortImports": true,
+    // 配置 Tailwind 类排序
+    "sortTailwindcss": true
+}
